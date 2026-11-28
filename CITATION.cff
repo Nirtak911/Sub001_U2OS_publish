@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or analysis workflow, please cite it as below."
 authors:
   - family-names: "Stuber"
-    given-names: "Katrin A."
+    given-names: "Katrin"
     orcid: "https://orcid.org/0000-0003-2474-1148"
     affiliation: "Novo Nordisk Foundation Center for Protein Research, Department of Cellular and Molecular Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Denmark; Copenhagen Center for Glycocalyx Research, Department of Cellular and Molecular Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Denmark"
   - family-names: "Martinez-Val"
